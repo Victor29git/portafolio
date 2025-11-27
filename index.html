@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      src="https://kit.fontawesome.com/3eef91e975.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="tecnologias.js"></script>
+    <script src="proyectos.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>🎮 Mi Portafolio</h1>
+      <ul class="menu">
+        <li><a href="#inicio">▶ Sobre mí</a></li>
+        <li><a href="#skills">▶ Habilidades</a></li>
+        <li><a href="#proyectos">▶ Proyectos</a></li>
+        <li><a href="#contact">▶ Contacto</a></li>
+      </ul>
+    </header>
+
+    <section id="inicio" class="inicio">
+      <div class="text-skills"><h1>Sobre mi</h1></div>
+      <div class="inicio-container">
+        <!-- Lado izquierdo (contenido) -->
+        <div class="inicio-content">
+          <h1>Hola, soy Victor</h1>
+          <h1 class="text-nombre">Estudiante de Computación Científica</h1>
+          <div class="parrafo">
+            <p>
+              Tengo conocimientos en programación y matemáticas aplicadas. Me
+              interesa participar en proyectos innovadores donde pueda aportar
+              tanto en el desarrollo de software como en el análisis de datos.
+              Tengo experiencia en la creación de interfaces interactivas, la
+              conexión con bases de datos y el diseño de herramientas orientadas
+              al procesamiento y visualización de información. Mis áreas de
+              interés incluyen el modelamiento matemático, la inteligencia
+              artificial y el análisis de datos, campos en los que busco seguir
+              aprendiendo y contribuyendo. Estoy convencido de que la ciencia y
+              la tecnología son motores fundamentales para transformar nuestro
+              futuro.
+            </p>
+          </div>
+          <div class="social-links">
+            <a
+              href="https://github.com/Victor29git?tab=repositories"
+              class="fab fa-github"
+            ></a>
+            <a href="" class="fab fa-linkedin"></a>
+            <a href="" class="fab fa-twitter"></a>
+            <a href="" class="fab fa-instagram"></a>
+          </div>
+        </div>
+
+        <!-- Lado derecho (imagen) -->
+        <div class="inicio-img">
+          <img class="img-perfil" src="static/henry.jpg" alt="foto_perfil" />
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="text-skills-title"><h1>Skills</h1></div>
+      <div class="tecnologias" id="cards-tec"></div>
+      <!-- contenedor -->
+    </section>
+    <section class="stats" id="stats">
+      <!-- Gráfico de dona -->
+      <div class="stats-container1">
+        <canvas id="skillsDonutChart"></canvas>
+      </div>
+      <!-- Barra lateral -->
+      <div class="stats-container2">
+        <canvas id="projectsBarChart"></canvas>
+        <div class="text-skill" id="text-skills">
+          <h2>Selecciona una tecnologia y observa las estadisticas</h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="proyectos" id="proyectos">
+      <div class="text-skills"><h1>Proyectos personales</h1></div>
+      <div class="proyects-container" id="cards-proyect"></div>
+    </section>
+
+    <footer>
+      <p>© 2025 - Portafolio GV</p>
+    </footer>
+    <script src="porcentaje.js"></script>
+  </body>
+</html>

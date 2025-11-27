@@ -1,0 +1,279 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Sans", sans-serif; /* Fuente estilo retro */
+  background-image: url(static/fondo-noche.jpg);
+  color: #000dff;
+  text-align: center;
+}
+
+header {
+  padding: 20px 40px;
+  background: #11111e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: transparent;
+  background-image: url(static/ice2.jpeg);
+  background-size: cover;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+main {
+  padding: 3rem;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #000dff;
+  border: 2px solid #000dff;
+  padding: 0.5rem 2rem;
+  display: flex;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background: #000dff;
+  color: black;
+  box-shadow: 0 0 15px #000dff;
+}
+
+footer {
+  background: #111;
+  padding: 1rem;
+  font-size: 0.8rem;
+  border-top: 2px solid #000dff;
+}
+
+section {
+  max-width: 1040px;
+  margin: 100px auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.inicio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 0;
+}
+
+.inicio-content,
+.inicio-img {
+  background: linear-gradient(
+    to left,
+    #eeeeee 75%,
+    #333333 20%,
+    #333333 75%,
+    #eeeeee 75%
+  );
+  flex: 1; /* cada lado ocupa 50% */
+  padding: 20px;
+}
+
+.parrafo p {
+  font-size: 20px;
+  text-align: justify;
+  line-height: 1.6; /* mejora la legibilidad */
+}
+.inicio-container {
+  display: flex;
+  max-width: 1000px; /* ancho limitado tipo libro */
+  width: 90%;
+  background: linear-gradient(
+    to left,
+    #eeeeee 75%,
+    #333333 20%,
+    #333333 75%,
+    #eeeeee 75%
+  );
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.9); /* sombra elegante */
+  border-radius: 10px;
+  overflow: hidden; /* por si algo sobresale */
+}
+
+.inicio-img {
+  background: linear-gradient(0.25turn, #ddd0c1, #ebf8e1, #3f87a6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-left: 2px solid #ddd; /* línea en medio como libro */
+}
+
+.img-perfil {
+  max-width: 90%;
+  width: 300px;
+  border-radius: 10px;
+  filter: drop-shadow(0 0 0.75rem rgb(20, 73, 220));
+}
+
+.img-perfil:hover {
+  transform: scale(1.05); /* agranda la imagen al pasar el mouse */
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #1e1e1e;
+}
+
+.social-links a:hover {
+  background-color: #0008ff;
+  transform: translateY(-3px); /*movimiento hacia arriba*/
+}
+
+/*skills*/
+
+.text-skills {
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+.tecnologias {
+  display: flex;
+  flex-wrap: wrap; /* 👈 permite que las cards bajen a otra fila */
+  gap: 20px; /* espacio entre cards */
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  width: 100%; /* que ocupe todo el ancho disponible */
+  height: auto; /* deja que crezca según el contenido */
+}
+
+.tecnologias:hover {
+  box-shadow: 0 0 30px;
+}
+
+.tec-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+}
+
+.tec-img:hover {
+  transform: scale(1.05);
+}
+
+.text-nombre {
+  color: rgb(90, 169, 205);
+}
+
+.proyects-container {
+  display: grid;
+  gap: 2rem; /* espacio entre cards */
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+.proyect-card {
+  background: #1e1e1e;
+  border-radius: 20px;
+  padding: 20px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: rgb(240, 255, 255);
+}
+
+.proyect-img {
+  color: aliceblue;
+  border-radius: 20px;
+  box-shadow: 0 0 30px;
+  width: 100%;
+  height: 200px;
+}
+
+.proyect-card span {
+  background-color: #121212;
+  border-radius: 10px;
+  padding: 20px;
+  gap: 20x;
+  margin: 20px;
+}
+
+.links a,
+.social-links a {
+  color: aliceblue;
+  text-decoration: none;
+}
+
+.links {
+  padding: 20px;
+  gap: 20px;
+}
+
+.links a {
+  border-radius: 20px;
+  background-color: #121212;
+  padding: 10px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stats-container1 {
+  display: flex;
+  width: 400px;
+  height: 400px;
+  justify-content: center;
+}
+.stats-container2 {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  height: 400px;
+  gap: 40px;
+}
+
+.text-skill {
+  margin-top: 10px;
+  border: 2px solid #000dff;
+  background-color: #ddd;
+  border-radius: 20px;
+  background-image: url(static/zazul-brillante.jpg);
+}
+
+.inicio {
+  display: flex;
+  flex-wrap: wrap;
+}
